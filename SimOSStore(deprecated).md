@@ -4,5 +4,5 @@ This project wasn't working at all, so I deprecated it. I may still use the serv
 /SimOS/programs/storePublish - The client file to upload apps.  
 /SimOSStore/SimOSStore - Main server file.  
 /SimOSStore/StoreCreator/ - Would have been used to hold records on who is uploading to the store.   
-/SimOSStore/StorePackage/*.info - Used to hold information on a package.  
-/SimOSStore/StorePackage/*.dat - Used to store the files in a package.
+/SimOSStore/StorePackage/\*.info - Used to hold information on a package.  
+/SimOSStore/StorePackage/\*.dat - Used to store the files in a package.
