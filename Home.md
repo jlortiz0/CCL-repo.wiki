@@ -1,5 +1,5 @@
-Welcome to the CCL-repo wiki! (because it needs documentation)
+Welcome to my(jlortiz0's) CCL-repo wiki! (because it needs documentation)
 
-Use the sidebar to find stuff. Also, this will be incomplete essentially all the time.
+Use the sidebar to find stuff. Also, there is no guarantee that everything will be up to date.
 
 Good luck..?
