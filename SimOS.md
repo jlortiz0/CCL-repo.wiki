@@ -2,7 +2,7 @@ SimOS is not really an OS in my opinion, it is more of a program selection GUI. 
 
 SimOS - Main file, defines the system API. Can be run with "-safe" to start in safemode.  
 registry - Stores settings a la the Windows registry (but a lot less complex).  
-registry.disk - Registry for install disks.
+registry.disk - Registry for install disks.  
 startup(folder) - Anything in this folder is run by SimOS.  
 * diskGreet - Greeting for install disks
 programs(folder) - Contains SimOS' programs:
