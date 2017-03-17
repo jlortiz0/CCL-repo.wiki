@@ -10,8 +10,7 @@ The JMail Programs
 
 I wrote the first versions of the JMail programs in 2014.  
 The client is still available in /SimOSStore/StorePackage/JMail.dat, but  
-the server is so crappy I won't release it. The current generation of  
-JMail is generation 3.  
+the server is so crappy I won't release it.  The rest of the article will talk about the newest version/
   
 The client-server communications are modified SMTP commands. The server also  
 has an administrator console with the following commands:  
