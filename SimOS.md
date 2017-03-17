@@ -10,4 +10,5 @@ programs(folder) - Contains SimOS' programs:
 * control - Control panel, new features will be added as time progresses.
 * installer - Installs SimOS from a disk. Will not run unless on a disk.  
 * help - Quick little help widget, may be removed later.
-* apt - Incomplete application manager. Currently only a command line tool.
+* apt - Incomplete application manager. Currently only a command line tool.  
+* apt-host - Incomplete APT server hoster.
