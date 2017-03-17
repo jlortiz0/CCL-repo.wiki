@@ -6,5 +6,5 @@ installer - Creates a self-extracting compressed folder. Not that great.
 qft - Quickly transfers a file to another computer.  
 size - Gets the size of a folder.  
 zip - Turns a folder into a file.  
-unzip - Undoes the above operation.
+unzip - Undoes the above operation.  
 octo - Prints the keycode of any key pressed until the program is terminated.
