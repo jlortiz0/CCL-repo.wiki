@@ -3,7 +3,7 @@ in /bin/.
 
 jCAH - Buggy Cards Against Humanity thing.  
 jWiretap - An old program that reads incoming messages to the computer of your choice.  
-JWebServer.jzip - A server that sends Lua files masquerading as webpages.
+JWebServer.jzip - A server that sends Lua files masquerading as webpages.  
 jKahoot - Quiz game. Works, but doesn't give points or generate reports.
 
 The JMail Programs
