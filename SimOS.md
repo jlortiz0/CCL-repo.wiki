@@ -9,4 +9,4 @@ programs(folder) - Contains SimOS' programs:
 * installer - Installs SimOS from a disk. Will not run unless on a disk. 
 * view - File viewer, kinda crappy. Might get rid of it.  
 * apt - Incomplete application manager. Currently only a command line tool. 
-* apt-host - APT server hoster. Place apps in apt-share. May add something to automatically format them.
+* apt-host - APT server hoster. Place apps in /apt-share/. May add something to automatically format them.
